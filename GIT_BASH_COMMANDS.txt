@@ -1,0 +1,174 @@
+# 🎯 EXACT COPY-PASTE GIT BASH COMMANDS - WINDOWS
+
+> **Open Git Bash and paste these commands one by one**
+
+---
+
+## 📍 PREREQUISITE CHECK (Do This First!)
+
+```bash
+nvcc --version
+```
+Should show: `release 11.x`
+
+```bash
+nvidia-smi
+```
+Should show: Your GPU listed
+
+---
+
+## 🔧 COMPLETE COMMAND SEQUENCE
+
+### Step 1: Navigate to Project
+```bash
+cd /c/Users/DIVYANSH/CUDA/cuda_image_processor
+ls -la
+```
+
+### Step 2: Git Configuration (First Time Only)
+```bash
+git config --global user.name "Your Full Name"
+git config --global user.email "your.email@example.com"
+```
+
+### Step 3: Initialize Git
+```bash
+git init
+git status
+```
+
+### Step 4: Add All Files
+```bash
+git add .
+git status
+```
+
+### Step 5: Create Commit
+```bash
+git commit -m "Initial commit: CUDA GPU Image Processor
+
+- 4 custom CUDA kernels for image processing
+- Batch processing of 100+ images  
+- GPU acceleration with NVIDIA CUDA
+- CMake and Make build systems
+- Comprehensive documentation"
+```
+
+### Step 6: Add GitHub Remote (IMPORTANT: Replace YOUR_USERNAME!)
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/cuda_image_processor.git
+git remote -v
+```
+
+### Step 7: Rename Branch
+```bash
+git branch -M main
+```
+
+### Step 8: Push to GitHub
+```bash
+git push -u origin main
+```
+*(First time may prompt for credentials - use GitHub password or personal token)*
+
+### Step 9: Verify on GitHub
+Open in browser: `https://github.com/YOUR_USERNAME/cuda_image_processor`
+
+---
+
+## 🏗️ BUILD COMMANDS
+
+### Create Build Directory
+```bash
+mkdir -p build
+cd build
+```
+
+### Configure with CMake (Windows)
+```bash
+cmake .. -G "Visual Studio 16 2019"
+```
+
+### Build Project
+```bash
+cmake --build . --config Release --parallel 4
+```
+
+### Return to Root
+```bash
+cd ..
+```
+
+---
+
+## ✅ TEST EXECUTION
+
+### Run Tests
+```bash
+./build/Release/cuda_image_processor.exe --test
+```
+
+### View Output
+```bash
+ls -lh data/output/
+```
+
+---
+
+## 📤 PUSH PROOF OF EXECUTION
+
+### Commit Results
+```bash
+git add data/output/
+git commit -m "Add execution proof: GPU tests successful"
+git push origin main
+```
+
+---
+
+## 🏷️ CREATE RELEASE TAG
+
+### Create Tag
+```bash
+git tag -a v1.0 -m "Version 1.0: Complete CUDA Implementation"
+```
+
+### Push Tag
+```bash
+git push origin v1.0
+```
+
+---
+
+## ✔️ FINAL VERIFICATION
+
+```bash
+git status
+```
+Should show: `nothing to commit, working tree clean`
+
+```bash
+git log --oneline
+```
+Should show your commits
+
+```bash
+git remote -v
+```
+Should show GitHub URL
+
+---
+
+## 🎯 YOUR SUBMISSION URL
+
+After all steps, submit this URL:
+```
+https://github.com/YOUR_USERNAME/cuda_image_processor
+```
+
+**Replace YOUR_USERNAME with your actual GitHub username!**
+
+---
+
+**Done! You're ready to submit.** ✅

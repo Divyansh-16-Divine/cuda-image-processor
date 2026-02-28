@@ -1,0 +1,85 @@
+# Git ignore file for CUDA Image Processor
+
+# Build artifacts
+build/
+bin/
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.dll
+*.so
+*.su
+*.gch
+*.pch
+
+# CUDA-specific build artifacts
+*.cubin
+*.ptx
+*.fatbin
+*.gpu
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.cproject
+.settings/
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+Release/
+Debug/
+x64/
+x86/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# Data files (optional - uncomment to ignore)
+# data/input/*.ppm
+# data/output/*.ppm
+# data/output/*.pgm
+
+# Output logs
+*.log
+output.txt
+stderr.txt
+stdout.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+.~*
+
+# Dependencies
+dependencies/
+libs/
+third_party/
+
+# OS-specific
+Thumbs.db
+.directory
