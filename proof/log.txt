@@ -1,0 +1,2569 @@
+DIVYANSH@Divine MINGW64 ~/CUDA/cuda_image_processor
+$ mkdir -p build && cd build && cmake .. -G "Visual Studio 16 2019" && cmake --build . --config Release && cd ..
+-- Selecting Windows SDK version 10.0.19041.0 to target Windows 10.0.26200.
+-- The CUDA compiler identification is NVIDIA 13.1.115 with host compiler MSVC 19.29.30158.0
+-- The CXX compiler identification is MSVC 19.29.30158.0
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/bin/nvcc.exe - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/VC/Tools/MSVC/14.29.30133/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found CUDAToolkit: C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/include;C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.1/include/cccl (found version "13.1.115")
+-- CUDA found at:
+-- Building for CUDA architecture: 75
+-- Configuring done (9.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/DIVYANSH/CUDA/cuda_image_processor/build
+Microsoft (R) Build Engine version 16.11.2+f32259642 for .NET Framework
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+  1>Checking Build System
+  Building Custom Rule C:/Users/DIVYANSH/CUDA/cuda_image_processor/CMakeLists.txt
+  Compiling CUDA source file ..\src\cuda_kernels.cu...
+
+  C:\Users\DIVYANSH\CUDA\cuda_image_processor\build>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.1\bin\nvcc.exe"  --use-local-env -ccbin "C:\Pro
+  gram Files (x86)\Microsoft Visual Studio\2019\BuildTools\VC\Tools\MSVC\14.29.30133\bin\HostX64\x64" -x cu   -IC:\Users\DIVYANSH\CUDA\cuda_image_processor
+  \include -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.1\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.1\include\cccl" -
+  I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.1\include"     --keep-dir x64\Release  -maxrregcount=0    --machine 64 --compile -cudart static
+  -std=c++17 --generate-code=arch=compute_75,code=[compute_75,sm_75] -Xcompiler="/EHsc -Ob2"   -D_WINDOWS -DNDEBUG -D"CMAKE_INTDIR=\"Release\"" -D_MBCS -DW
+  IN32 -D_WINDOWS -DNDEBUG -D"CMAKE_INTDIR=\"Release\"" -Xcompiler "/EHsc /W4 /nologo /O2 /FS   /MD /GR" -Xcompiler "/Fdcuda_image_processor.dir\Release\vc
+  142.pdb" -o cuda_image_processor.dir\Release\cuda_kernels.obj "C:\Users\DIVYANSH\CUDA\cuda_image_processor\src\cuda_kernels.cu"
+  cuda_kernels.cu
+  tmpxft_0000075c_00000000-7_cuda_kernels.cudafe1.cpp
+  main.cpp
+  image_processor.cpp
+  image_utils.cpp
+  Generating Code...
+  cuda_image_processor.vcxproj -> C:\Users\DIVYANSH\CUDA\cuda_image_processor\build\bin\Release\cuda_image_processor.exe
+  Building Custom Rule C:/Users/DIVYANSH/CUDA/cuda_image_processor/CMakeLists.txt
+
+DIVYANSH@Divine MINGW64 ~/CUDA/cuda_image_processor
+$ ./build/bin/Release/cuda_image_processor.exe --test
+==============================================
+     CUDA Image Processing Tool v1.0
+==============================================
+
+ImageProcessor initialized on CUDA device: NVIDIA GeForce GTX 1650
+Compute Capability: 7.5
+Generating 100 test images...
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.504
+========================
+
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.752
+========================
+
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.876
+========================
+
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 253
+Mean value: 126.008
+========================
+
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 254
+Mean value: 126.805
+========================
+
+Total images loaded: 100
+
+==============================================
+  Processing 100 images with brightness operation
+==============================================
+
+Processing image 1/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_1.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 2/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_2.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 3/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_3.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 4/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_4.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 5/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_5.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 6/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_6.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 7/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_7.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 8/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_8.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 9/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_9.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 10/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_10.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 11/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_11.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 12/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_12.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 13/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_13.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 14/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_14.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 15/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_15.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 16/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_16.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 17/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_17.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 18/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_18.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 19/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_19.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 20/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_20.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 21/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_21.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 22/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_22.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 23/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_23.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 24/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_24.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 25/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_25.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 26/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_26.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 27/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_27.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 28/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_28.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 29/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_29.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 30/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_30.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 31/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_31.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 32/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_32.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 33/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_33.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 34/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_34.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 35/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_35.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 36/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_36.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 37/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_37.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 38/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_38.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 39/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_39.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 40/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_40.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 41/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_41.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 42/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_42.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 43/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_43.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 44/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_44.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 45/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_45.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 46/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_46.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 47/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_47.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 48/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_48.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 49/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_49.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 50/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_50.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 51/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_51.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 52/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_52.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 53/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_53.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 54/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_54.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 55/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_55.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 56/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_56.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 57/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_57.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 58/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_58.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 59/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_59.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 60/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_60.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 61/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_61.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 62/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_62.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 63/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_63.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 64/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_64.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 65/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_65.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 66/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_66.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 67/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_67.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 68/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_68.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 69/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_69.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 70/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_70.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 71/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_71.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 72/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_72.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 73/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_73.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 74/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_74.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 75/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_75.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 76/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_76.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 77/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_77.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 78/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_78.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 79/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_79.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 80/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_80.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 81/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_81.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 82/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_82.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 83/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_83.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 84/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_84.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 85/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_85.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 86/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_86.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 87/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_87.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 88/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_88.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 89/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_89.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 90/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_90.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 91/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_91.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 92/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_92.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 93/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_93.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 94/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_94.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 95/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_95.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+Processing image 96/100 (256x256)
+Allocated 192 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_96.ppm
+
+=== Image Statistics ===
+Dimensions: 256x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.672
+========================
+
+
+Processing image 97/100 (512x512)
+Allocated 768 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_97.ppm
+
+=== Image Statistics ===
+Dimensions: 512x512
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.043
+========================
+
+
+Processing image 98/100 (1024x1024)
+Allocated 3072 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_98.ppm
+
+=== Image Statistics ===
+Dimensions: 1024x1024
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.198
+========================
+
+
+Processing image 99/100 (128x256)
+Allocated 96 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_99.ppm
+
+=== Image Statistics ===
+Dimensions: 128x256
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 168.008
+========================
+
+
+Processing image 100/100 (640x480)
+Allocated 900 KB on GPU
+Image copied to GPU
+Brightness adjusted (factor=1.5)
+Image copied from GPU
+Saved image: data/output/processed_100.ppm
+
+=== Image Statistics ===
+Dimensions: 640x480
+Channels: 3
+Min value: 0
+Max value: 255
+Mean value: 169.125
+========================
+
+
+==============================================
+  Processing Complete
+==============================================
+Total images: 100
+Successfully processed: 100
+Total time: 813 ms
+Average time per image: 8.13 ms
+
+Output saved to: data/output
